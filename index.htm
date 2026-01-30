@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyzexx | Trading Education & Analysis</title>
+<style>
+body {margin:0; font-family: Arial, sans-serif; background:#000; color:#FFD700; line-height:1.6;}
+header {background:#111; padding:20px; text-align:center;}
+header h1 {color:#FFD700; margin:0;}
+header p {margin-top:5px; color:#FFD700;}
+nav {background:#111; padding:10px; text-align:center;}
+nav a {color:#FFD700; margin:0 12px; text-decoration:none; font-weight:bold;}
+section {padding:40px 20px; max-width:1000px; margin:auto;}
+h2 {color:#FFD700;}
+.box {background:#111; padding:20px; margin:20px 0; border-radius:8px; border:1px solid #FFD700;}
+.btn {display:inline-block; padding:12px 20px; background:#FFD700; color:#000; text-decoration:none; border-radius:6px; font-weight:bold;}
+input[type="password"], input[type="text"] {padding:10px; margin:5px 0; width:80%; border-radius:6px; border:none;}
+input[type="submit"] {padding:10px 20px; background:#FFD700; border:none; color:#000; border-radius:6px; cursor:pointer; font-weight:bold;}
+.hidden {display:none;}
+iframe {width:100%; height:500px; border:0; border-radius:8px;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CYZEXX</h1>
+  <p>Smart Trading • Real Knowledge</p>
+</header>
+
+<nav>
+  <a href="#home">Why Cyzexx</a>
+  <a href="#vip">VIP & Content</a>
+  <a href="#analysis">Market Analysis</a>
+</nav>
+
+<!-- 1️⃣ Home / Why Cyzexx -->
+<section id="home">
+  <h2>Why Cyzexx.com?</h2>
+  <div class="box">
+    <p>Cyzexx is a platform designed to educate traders, provide market insights, and help users make smart, informed trading decisions.</p>
+    <p>Our goal is to teach trading principles, risk management, and analysis techniques.</p>
+    <p>We do NOT guarantee profits. All trading decisions are the user’s responsibility.</p>
+  </div>
+</section>
+
+<!-- 2️⃣ VIP & Content Plan -->
+<section id="vip">
+  <h2>VIP & Content Plan</h2>
+  <div class="box">
+    <h3>VIP Access</h3>
+    <p>Cyzexx VIP provides advanced educational content and in-depth analysis.</p>
+    <div id="vipLogin">
+      <form onsubmit="return checkPassword()">
+        <input type="text" id="username" placeholder="Username" required><br>
+        <input type="password" id="password" placeholder="Password" required><br>
+        <input type="submit" value="Login">
+      </form>
+    </div>
+    <div id="vipContent" class="hidden">
+      <ul>
+        <li>Weekly deep market analysis</li>
+        <li>EMA & Price Action breakdown</li>
+        <li>Risk management & psychology lessons</li>
+        <li>Premium educational charts</li>
+      </ul>
+      <p>⚠️ Educational purpose only. No profit guarantee.</p>
+    </div>
+
+    <h3>Content Plan</h3>
+    <ul>
+      <li>Daily: BTC/ETH overview, trend analysis, chart snapshot</li>
+      <li>Weekly: EMA, PA, Risk Management lessons, Market overview</li>
+      <li>VIP Content (2–3 posts/week): Detailed chart analysis, Strategy breakdown</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3️⃣ Market Analysis -->
+<section id="analysis">
+  <h2>Market Analysis</h2>
+  <div class="box">
+    <p>Educational market insights with live chart data.</p>
+    <iframe src="https://s.tradingview.com/widgetembed/?symbol=BITSTAMP:BTCUSD&interval=D&theme=Dark&style=1" allowfullscreen></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Cyzexx. All rights reserved.</p>
+</footer>
+
+<script>
+function checkPassword(){
+  const user = document.getElementById('username').value;
+  const pass = document.getElementById('password').value;
+  if(user === "vipuser" && pass === "12345"){
+    document.getElementById('vipLogin').classList.add('hidden');
+    document.getElementById('vipContent').classList.remove('hidden');
+    alert("Welcome to VIP!");
+    return false;
+  } else {
+    alert("Incorrect username or password");
+    return false;
+  }
+}
+</script>
+
+</body>
+</html>
